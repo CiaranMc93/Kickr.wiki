@@ -11,3 +11,7 @@ The first version of the application will have the basics with regard to viewing
 Version 2.0.0
 
 Version 3.0.0
+
+Pictures of the application as of 9:53 on the 23/02/2018
+
+https://imgur.com/a/i9xjE
